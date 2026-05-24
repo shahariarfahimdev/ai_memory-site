@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Database Design | AI Chatbot Memory Store</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-dot"></span>Memory_System_AI</a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Overview</a>
+      <a class="active" href="database.html">Database</a>
+      <a href="operations.html">Operations</a>
+      <a href="figures.html">Screenshots</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero reveal">
+      <p class="eyebrow">Data Model Design</p>
+      <h1>Two collections power the AI memory system.</h1>
+      <p class="lead">The prototype uses the database <strong>Memory_System_AI</strong> with two collections: <strong>users</strong> and <strong>memories</strong>.</p>
+    </section>
+
+    <section class="schema-grid reveal">
+      <article class="schema-card">
+        <p class="eyebrow">Users Collection</p>
+        <h2>Profile Memory</h2>
+        <p>Stores each user’s identity, preferences, hobbies, music, learning goals, and recent questions.</p>
+        <ul class="field-list">
+          <li>userId</li><li>name</li><li>preferredLanguage</li><li>favoriteFoods[]</li><li>hobbies[]</li><li>favoriteMusic[]</li><li>learningGoals[]</li><li>recentQuestions[]</li>
+        </ul>
+      </article>
+      <article class="schema-card">
+        <p class="eyebrow">Memories Collection</p>
+        <h2>Question Memory</h2>
+        <p>Stores question records connected to userId, making it easy to retrieve past interactions.</p>
+        <ul class="field-list compact-list">
+          <li>userId</li><li>question</li><li>timestamp</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="database-layout reveal">
+      <article class="code-card">
+        <p class="eyebrow">Sample User Document</p>
+<pre>{
+  "userId": 1,
+  "name": "Shahariar",
+  "preferredLanguage": "English",
+  "favoriteFoods": ["Biryani", "Pizza", "Kacchi Biryani"],
+  "hobbies": ["Coding", "Gym"],
+  "favoriteMusic": ["Pop", "Nasheed"],
+  "learningGoals": ["Java", "MongoDB"],
+  "recentQuestions": ["How do I learn Java?", "How does MongoDB work?"]
+}</pre>
+      </article>
+      <figure class="zoomable">
+        <img src="assets/final_project_p03_img01.png" alt="Users collection in MongoDB Compass">
+        <figcaption>Figure 2 – Users Collection</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <dialog id="imageDialog"><button id="closeDialog">×</button><img alt=""><p></p></dialog>
+  <footer>Database design · AI Chatbot Memory Store</footer>
+</body>
+</html>

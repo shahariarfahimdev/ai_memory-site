@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operations | AI Chatbot Memory Store</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-dot"></span>Memory_System_AI</a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Overview</a>
+      <a href="database.html">Database</a>
+      <a class="active" href="operations.html">Operations</a>
+      <a href="figures.html">Screenshots</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero reveal">
+      <p class="eyebrow">MongoDB Prototype Operations</p>
+      <h1>Insertion, retrieval, update, and recommendation query.</h1>
+      <p class="lead">The project demonstrates how a document database can support intelligent AI memory management.</p>
+    </section>
+
+    <section class="operation-stack reveal">
+      <article class="operation-card"><span>Operation 1</span><h2>Insert Data</h2><pre>{
+  "userId": 6,
+  "name": "David",
+  "preferredLanguage": "English",
+  "hobbies": ["Gaming"]
+}</pre></article>
+      <article class="operation-card"><span>Operation 2</span><h2>Retrieve Data</h2><pre>{
+  "name": "Shahariar"
+}</pre></article>
+      <article class="operation-card"><span>Operation 3</span><h2>Update Data</h2><pre>Filter:
+{
+  "name": "Shahariar"
+}
+
+Update:
+{
+  "$push": {
+    "favoriteFoods": "Kacchi Biryani"
+  }
+}</pre></article>
+      <article class="operation-card"><span>Operation 4</span><h2>Recommendation Query</h2><pre>{
+  "hobbies": "Coding"
+}</pre></article>
+    </section>
+
+    <section class="proof-strip reveal">
+      <figure class="zoomable"><img src="assets/final_project_p04_img01.png" alt="Update user preference operation"><figcaption>Figure 4 – Update User Preference</figcaption></figure>
+      <figure class="zoomable"><img src="assets/final_project_p05_img01.png" alt="Recommendation query in MongoDB Compass"><figcaption>Figure 5 – Recommendation Query</figcaption></figure>
+    </section>
+
+    <section class="split-section reveal">
+      <article class="content-card"><p class="eyebrow">Why MongoDB Fits</p><p>MongoDB supports flexible user profiles, nested memory data, arrays, efficient retrieval, and schema flexibility. These features make it ideal for AI memory systems.</p></article>
+      <article class="content-card accent-card"><p class="eyebrow">Conclusion</p><p>This project successfully demonstrates insertion, retrieval, update, and recommendation operations using MongoDB.</p></article>
+    </section>
+  </main>
+
+  <dialog id="imageDialog"><button id="closeDialog">×</button><img alt=""><p></p></dialog>
+  <footer>Operations · AI Chatbot Memory Store</footer>
+</body>
+</html>
