@@ -2,6 +2,8 @@
 
 CST 3624 Final Project website for Shahariar Fahim.
 
+[View the project site](https://shahariarfahimdev.github.io/ai_memory-site/index.html)
+
 ## Pages
 - `index.html` — project overview
 - `database.html` — database and data model design
