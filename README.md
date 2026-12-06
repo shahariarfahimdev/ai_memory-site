@@ -12,3 +12,9 @@ CST 3624 Final Project website for Shahariar Fahim.
 
 ## GitHub Upload
 Upload the full folder to a GitHub repository. Keep the file names and `assets` folder exactly as they are.
+
+## Portfolio navigation
+
+**Applied project · Project 8 of 27.** MongoDB chatbot memory-store project and documented database operations.
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
